@@ -3,8 +3,8 @@
 # Stack
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-7759b5?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/PHYTHON-7759b5?style=flat-square&logo=phython&logoColor=white" alt="PHYTON" />
-  <img src="https://img.shields.io/badge/NODE.JS-7759b5?style=flat-square&logo=node.js&logoColor=white" alt="NODE JS" />
+  <img src="https://img.shields.io/badge/PYTHON-7759b5?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/NODE.JS-7759b5?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
 # Stats
