@@ -40,30 +40,29 @@ jobs:
 
           # Dark appearance
           extras_css: |
-            :root {
-              color-scheme: dark;
-            }
-
-            body {
-              background: #111014 !important;
-            }
-
             h1, h2, h3 {
-              color: #9c6bff !important;
+              color: #a78bfa !important;
             }
 
-          # Languages - Indepth analysis
-          plugin_languages: yes
-          plugin_languages_indepth: yes
-          plugin_languages_sections: most-used
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 0%
-          plugin_languages_details: lines, bytes-size, percentage
-          plugin_languages_colors: github
+            h2 {
+              border-bottom: 1px solid #6d28d9 !important;
+            }
 
-          # Analysis limits
-          plugin_languages_analysis_timeout: 30
-          plugin_languages_analysis_timeout_repositories: 15
+            a {
+              color: #c4b5fd !important;
+            }
+
+            strong, b {
+              color: #ddd6fe !important;
+            }
+
+            .field {
+              background-color: #171321 !important;
+            }
+
+            .field-content {
+              background-color: #171321 !important;
+            }
 
           # Isometric calendar
           plugin_isocalendar: yes
